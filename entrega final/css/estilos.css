@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&family=Pinyon+Script&display=swap');
+
+body {
+    font-family: 'Newsreader', serif;
+    background-color: #fff5f5;
+}
+
+h2 {
+    font-family: 'Pinyon Script', cursive;
+}
+
+h1 {
+  font-size: 2.5rem;
+}
+
+p {
+  font-size: 1.1rem;
+}
+
+.shadow-lg
+{
+    box-shadow: 1px 4px 8px rgba(126, 23, 75, 0.652) !important;
+}

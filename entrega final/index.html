@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pastelería</title>
+
+    <!--link boostrap-->
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+<!--link a iconos-->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+<!--nuestros estilos-->
+    <link rel="stylesheet" href="css/estilos.css">
+
+<!--link de bootsrap javascript-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    
+</head>
+
+<body>
+
+<nav class="navbar fixed-top navbar-expand-lg bg-danger-subtle">
+  <div class="container-lg">
+
+    <!-- logo -->
+    <a class="navbar-brand text-decoration-none text-danger-emphasis fs-2 m-0" href="index.html">
+    <h2>Pastelería</h2>
+    </a>
+
+    <!-- botón -->
+    <button class="navbar-toggler text-danger-emphasis border border-1 border-danger-subtle" type="button"
+            data-bs-toggle="collapse" data-bs-target="#miNav">
+      <span class="bi bi-asterisk text-danger-emphasis"></span>
+    </button>
+
+    <!-- links -->
+    <div class="collapse navbar-collapse justify-content-end" id="miNav">
+
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a target="_blank" href="https://www.instagram.com/" class="nav-link text-danger-emphasis">Instagram</a>
+        </li>
+
+        <li class="nav-item">
+          <a target="_blank" href="https://www.google.com/maps/place/Panttini+Pasteler%C3%ADa/@-34.562848,-58.4721085,15z/data=!4m9!1m2!2m1!1spasteleria!3m5!1s0x95bcb5af744e7ffd:0xecd0138a9bd70518!8m2!3d-34.5628482!4d-58.454599!16s%2Fg%2F11t5zqlwh9?authuser=0&entry=ttu&g_ep=EgoyMDI1MTExNy4wIKXMDSoASAFQAw%3D%3D" class="nav-link text-danger-emphasis">Encontranos</a>
+        </li>
+      </ul>
+
+    </div>
+
+  </div>
+</nav> <!--cierra el nav-->
+
+<main class="container-md mt-5 pt-4">
+
+<section class="row justify-content-center text-center text-danger-emphasis p-5">
+
+    <div class="col-12 col-md-11 col-lg-10 mx-auto">
+        <img class="img-fluid rounded" src="imagenes/grande.jpg" alt="">
+    </div>
+
+    <div class="col-12 col-md-10 col-lg-8 mx-auto mt-4">
+        <h1 class="fw-bold">Tu Día Más Dulce con Nuestros Sabores Únicos</h1>
+        <p>Hay muchas variaciones de recetas tradicionales y propias, elaboradas con dedicación para brindarte una experiencia dulce y memorable.</p>
+    </div>
+
+</section>
+
+<section class="row justify-content-around align-items-center text-center text-danger-emphasis p-5">
+
+<div class="col-md-5 col-lg-3 p-4 d-flex flex-column align-items-center">
+
+    
+    <h3 class="fs-5">Pastelería Artesanal</h3>
+    <p class="w-75">Hay muchas variaciones de pasteles y postres clásicos elaborados con ingredientes frescos y una técnica cuidada en cada detalle.</p>
+
+    <button class="btn btn-outline-dark">Ver más</button>
+
+</div>  
+
+<div class="col-md-5 col-lg-3 p-4 d-flex flex-column align-items-center">
+    
+    <h3 class="fs-5 text-decoration-underline">Mesas Dulces</h3>
+    <p class="w-75">Hay muchas variaciones de opciones personalizadas para eventos, adaptadas a tus gustos, temática y estilo único.</p>
+
+    <button class="btn btn-outline-dark">Ver más</button>
+
+</div>
+
+<div class="col-md-5 col-lg-3  p-4 d-flex flex-column align-items-center">
+  
+    <h3 class="fs-5">Tortas Personalizadas</h3>
+    <p class="w-75">Hay muchas variaciones de diseños hechos a medida para cumpleaños, bodas y ocasiones especiales, creados según tu idea.</p>
+
+    <button data-bs-toggle="modal" data-bs-target="#miModal" class="btn btn-outline-dark text-uppercase">Info</button>
+
+</div>
+
+</section> <!--cierra section 1-->
+
+<section class="row justify-content-around align-items-center text-center text-danger-emphasis p-5" >
+
+    <div>
+        <h1 class="fw-bold text-capitalize">descubre nuestros sabores</h1>
+        <p>Es un hecho establecido que el encanto de nuestros productos radica en su presentación, aroma y sabor, creando recuerdos dulces en cada encuentro.</p>
+    </div>
+
+</section> <!--cierra section 2-->
+
+<section class="row justify-content-around align-items-center text-center p-5">
+
+    <div class="col-md-5 col-lg-4 d-flex flex-column align-items-center">
+        <img class="img-fluid shadow-lg rounded" src="imagenes/1.jpg" alt="">
+    </div>
+
+     <div class="col-md-5 col-lg-4 d-flex flex-column align-items-center">
+        <img class="img-fluid shadow-lg rounded" src="imagenes/2.jpg" alt="">
+    </div>
+
+</section>
+
+</main>
+
+<footer class="bg-danger-subtle text-center text-danger-emphasis p-4 mt-4">
+    <p>&copy; 2024 Pastelería. Todos los derechos reservados.</p>
+    <p><a class="text-decoration-none text-danger-emphasis fw-bold fst-italic" href="mailto:luciargalli@gmail.com?subject=Mensaje%20desdela%20web">luciargalli@gmail.com</a></p>
+
+
+<div class="modal fade" tab-index="-1" id="miModal">
+
+    <div class="modal-dialog modal-lg">
+
+        <div class="modal-content">
+            
+            <div class="modal-header">
+                <h2 class="text-danger-emphasis">Tortas Personalizadas</h2>
+            </div> <!--header del modal-->
+
+            <div class="modal-body">
+                <p class="text-danger-emphasis">Creamos tortas totalmente personalizadas según tu idea. Podés elegir el diseño, la temática, los sabores y los detalles especiales para que tu torta sea única. Realizamos tortas para <em>cumpleaños, bodas, aniversarios, eventos corporativos y toda ocasión especial.</em></p>
+            </div> <!--body del modal-->
+
+            <div class="modal-footer">
+                <button class="btn-close" data-bs-dismiss="modal"></button>
+            </div> <!--footer del modal-->
+
+        </div> <!--contenedor central-->
+
+    </div> <!--contenedor dialog-->
+
+</div> <!--contenedor modal general-->
+
+</body>
+</html>
